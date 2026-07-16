@@ -1,0 +1,158 @@
+Brand Gradient
+
+Your primary gradient (refined):
+
+background: linear-gradient(
+  90deg,
+  #FF9DAB 0%,
+  #E68CC9 40%,
+  #B58EEA 75%,
+  #8D8BEB 100%
+);
+Individual Colors
+Purpose	Hex
+Coral	#FF9DAB
+Soft Pink	#F3A6C8
+Lavender	#D79BE5
+Purple	#B58EEA
+Indigo	#8D8BEB
+🌞 Light Mode
+Background
+Background:      #FAFBFC
+Surface:         #FFFFFF
+Secondary:       #F4F6F8
+Card Hover:      #EEF2F7
+Text
+Primary:         #111827
+Secondary:       #4B5563
+Muted:           #6B7280
+Disabled:        #9CA3AF
+Borders
+Border:          #E5E7EB
+Light Border:    #F1F5F9
+Accent
+Primary Accent:  #A78BFA
+Hover:           #8B7CF2
+Active:          #7C6AF0
+Success
+#22C55E
+Warning
+#F59E0B
+Error
+#EF4444
+🌙 Dark Mode
+Background
+Background:      #0B0D12
+Surface:         #11151C
+Card:            #171B23
+Elevated:        #1D2230
+Text
+Primary:         #F8FAFC
+Secondary:       #CBD5E1
+Muted:           #94A3B8
+Disabled:        #64748B
+Borders
+Border:          #283142
+Subtle:          #1E293B
+Accent
+Primary Accent:  #B58EEA
+Hover:           #C39AF5
+Active:          #D5A9FF
+Buttons
+Primary
+
+Gradient:
+
+linear-gradient(
+90deg,
+#FF9DAB,
+#D79BE5,
+#8D8BEB
+);
+
+Text
+
+#FFFFFF
+
+Hover
+
+linear-gradient(
+90deg,
+#FFA9B5,
+#E3A8ED,
+#9A97F4
+);
+Secondary
+
+Light
+
+Background: #FFFFFF
+Border: #E5E7EB
+Text: #374151
+
+Dark
+
+Background: #171B23
+Border: #283142
+Text: #E2E8F0
+Links
+Normal:  #8D8BEB
+Hover:   #7C6AF0
+Visited: #B58EEA
+Inputs
+
+Light
+
+Background: #FFFFFF
+Border: #E5E7EB
+Focus: #B58EEA
+
+Dark
+
+Background: #11151C
+Border: #283142
+Focus: #B58EEA
+Gradient Usage
+
+Use the full gradient sparingly:
+
+Logo
+Primary CTA buttons
+Important badges
+Hero headings
+Loading bars
+Active navigation indicator
+
+Avoid using the gradient for body text or large backgrounds to keep the UI clean.
+
+Complete Design Tokens
+brand:
+  coral: "#FF9DAB"
+  pink: "#F3A6C8"
+  lavender: "#D79BE5"
+  purple: "#B58EEA"
+  indigo: "#8D8BEB"
+
+light:
+  background: "#FAFBFC"
+  surface: "#FFFFFF"
+  secondary: "#F4F6F8"
+  text: "#111827"
+  textSecondary: "#4B5563"
+  border: "#E5E7EB"
+
+dark:
+  background: "#0B0D12"
+  surface: "#11151C"
+  elevated: "#171B23"
+  text: "#F8FAFC"
+  textSecondary: "#CBD5E1"
+  border: "#283142"
+
+gradient:
+  start: "#FF9DAB"
+  middle1: "#E68CC9"
+  middle2: "#B58EEA"
+  end: "#8D8BEB"
+
+This palette gives PerkCommons a polished, modern identity that feels at home alongside products like GitHub, Linear, Vercel, and Stripe while keeping your pink-to-violet gradient as the distinctive brand signature.

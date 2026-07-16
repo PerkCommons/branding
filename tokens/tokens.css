@@ -1,0 +1,18 @@
+:root {
+  --pc-coral: #ee8293;
+  --pc-pink: #d98eb8;
+  --pc-lavender: #b279c3;
+  --pc-indigo: #7467d6;
+  --pc-canvas: #fafbfc;
+  --pc-surface: #ffffff;
+  --pc-soft: #f1f4f7;
+  --pc-ink: #111827;
+  --pc-muted: #5b6472;
+  --pc-line: #dfe4ea;
+  --pc-success: #176b43;
+  --pc-warning: #825313;
+  --pc-danger: #9b2c2c;
+  --pc-gradient: linear-gradient(90deg, #ee8293, #b279c3 52%, #7467d6);
+  --pc-radius-small: 4px;
+  --pc-radius-medium: 6px;
+}
